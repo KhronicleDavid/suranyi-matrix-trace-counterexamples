@@ -24,6 +24,6 @@ lake build
 ## 来源
 
 - M. Bencze，[About Surányi’s Inequality](https://rgmia.org/papers/v8n2/M4.pdf)，标量原式。
-- E. Masoumi，[MathOverflow Conjecture 3](https://mathoverflow.net/a/492298)，本文所反驳的矩阵推广。
+- E. Masoumi，[MathOverflow Conjecture 3](https://mathoverflow.net/a/499436)，本文所反驳的矩阵推广。
 
 论文和 Lean 源码由 OpenAI Codex 生成，核心定理由 Lean 4 核验。
